@@ -1,0 +1,20 @@
+version: "3.8"
+services:
+  ai_backend:
+    build: ./ai_backend
+    container_name: ai_backend
+    volumes:
+      - ./model:/app/model
+      - ./inputs:/inputs
+      - ./outputs:/app/outputs
+    ports:
+      - "8000:8000"
+  ui_backend:
+    build: ./ui_backend
+    container_name: ui_backend
+    volumes:
+      - ./ui_outputs:/app/outputs
+    ports:
+      - "8001:8000"
+    depends_on:
+      - ai_backend

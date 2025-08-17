@@ -1,0 +1,62 @@
+{
+  "image_info": {
+    "width": 1280,
+    "height": 720,
+    "filename": "img_3.png",
+    "processed_image": "/app/outputs/output.jpg"
+  },
+  "detection_params": {
+    "confidence_threshold": 0.5,
+    "nms_threshold": 0.4,
+    "use_nms": true
+  },
+  "results": {
+    "total_detections": 5,
+    "boxes": [
+      [
+        696,
+        403,
+        789,
+        464
+      ],
+      [
+        630,
+        395,
+        662,
+        418
+      ],
+      [
+        1162,
+        385,
+        1196,
+        456
+      ],
+      [
+        520,
+        411,
+        632,
+        455
+      ],
+      [
+        494,
+        385,
+        515,
+        396
+      ]
+    ],
+    "labels": [
+      "car",
+      "car",
+      "person",
+      "car",
+      "car"
+    ],
+    "scores": [
+      0.9437249898910522,
+      0.932876467704773,
+      0.8999736905097961,
+      0.7050400376319885,
+      0.5083221197128296
+    ]
+  }
+}
